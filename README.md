@@ -2,7 +2,6 @@
 
 [![Version Badge][version-image]][project-url]
 [![License][license-image]][license-url]
-[![Build Status][build-image]][build-url]
 
 > The building blocks of UI
 
@@ -163,7 +162,5 @@ This project is dedicated to the public domain as described by the [Unlicense](h
 
 [project-url]: https://github.com/ryanmorr/carbon
 [version-image]: https://img.shields.io/github/package-json/v/ryanmorr/carbon?color=blue&style=flat-square
-[build-url]: https://github.com/ryanmorr/carbon/actions
-[build-image]: https://img.shields.io/github/actions/workflow/status/ryanmorr/carbon/node.js.yml?style=flat-square
 [license-image]: https://img.shields.io/github/license/ryanmorr/carbon?color=blue&style=flat-square
 [license-url]: UNLICENSE
